@@ -1,6 +1,5 @@
 """
 BNBC 2020, Part VI: Structural Design, Chapter 3: Soil and Foundation
-Coordinate inputs, pile analysis, and reporting.
 """
 
 import math
